@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Health Dashboard</title>
+    <style>
+        body { font-family: Arial; margin: 20px; background-color: #d89a9a; }
+        .card { background-color: #fff; border: 1px solid #ccc; padding: 15px; margin: 10px; border-radius: 8px; box-shadow: 2px 2px 8px rgba(0,0,0,0.1); }
+        h2 { color: darkblue; }
+    </style>
+</head>
+<body>
+       <marquee>
+    <h1>SYSTEM HEALTH REPORT</h1>
+    </marquee>
+    <h1>    For more support please write on pramodd361@gmail.com</h1>
+    <div class="card">
+        <h2>{{ info.name }}</h2>
+        <p><b>Address:</b> {{ info.address }}</p>
+        <p><b>Hostname:</b> {{ info.hostname }}</p>
+        <p><b>OS:</b> {{ info.os }} {{ info.os_version }}</p>
+        <p><b>CPU Usage:</b> {{ info.cpu_usage }}%</p>
+        <p><b>RAM Usage:</b> {{ info.ram_usage }}%</p>
+        <p><b>Disk Usage:</b> {{ info.disk_usage }}%</p>
+    </div>
+</body>
+</html>
